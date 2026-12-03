@@ -1,0 +1,6 @@
+{
+  "name": "H9loop TriForge",
+  "description": "Three-stage pipeline AI agent (Plan, Design, Build) that turns one plain-text app idea into a locally saved, reviewable first-version web app with deterministic validation and gated approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

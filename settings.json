@@ -1,0 +1,25 @@
+{
+  "modelId": "gemini-3.1-flash-lite",
+  "maxAttempts": 2,
+  "inputMaxChars": 3000,
+  "runRoot": "runs",
+  "allowedExtensions": [
+    ".json",
+    ".md",
+    ".txt",
+    ".py",
+    ".html",
+    ".css",
+    ".js",
+    ".ts",
+    ".tsx"
+  ],
+  "governance": {
+    "clientOwner": "Assigned Consultant Lead (Practice Case)",
+    "supportOwner": "H9loop Training Support Desk",
+    "budgetApproved": false,
+    "retentionDays": 30,
+    "popiaApprovalRequired": true,
+    "practiceCasesOnly": true
+  }
+}
